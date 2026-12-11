@@ -1,0 +1,4 @@
+name = "piriquito-token"
+main = "worker/index.js"
+compatibility_date = "2026-12-10"
+# Coloque STELLAR_API_KEY como Secret no painel Cloudflare, nunca neste arquivo.
